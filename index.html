@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>พอร์ตโฟลิโอของฉัน | Personal Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Sarabun:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="เว็บไซต์แนะนำตัวและผลงาน">
+    <style>
+        body {
+            font-family: 'Sarabun', 'Inter', sans-serif;
+            /* Add Thai font */
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Portfolio.</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">หน้าแรก</a></li>
+                    <li><a href="#about">เกี่ยวกับฉัน</a></li>
+                    <li><a href="#skills">ทักษะ</a></li>
+                    <li><a href="#contact">ติดต่อ</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" aria-label="Toggle theme">🌙</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text fade-in-up">
+                <p class="greeting">สวัสดีครับ, ผมชื่อ</p>
+                <h1 class="name">อมรรัตน์ แสงก่ำ</h1>
+                <h2 class="role">นักเรียน</h2>
+                <p class="bio">นักเรียนสุดหล่อ</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn btn-primary">ติดต่อฉัน</a>
+                    <a href="#about" class="btn btn-outline">รู้จักฉันมากขึ้น</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in-up delay-200">
+
+                <img src="profile.jpg" class="profile-img" alt="รูปโปรไฟล์">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">เกี่ยวกับฉัน</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>ผมเป็นนักเรียนสาขาคอมพิวเตอร์ เว็บนี้ใช้เพื่อการเรียนเท่านั้น</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <h3>2+</h3>
+                        <p>ปีประสบการณ์</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>10+</h3>
+                        <p>โปรเจกต์ที่สำเร็จ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">ทักษะของฉัน</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3>ความสามารถพิเศษ</h3>
+                    <div class="skill-tags">
+                        <span>การนอน</span>
+                        <span>นอนหลับลึก</span>
+                        <span>นอนมาราธอน</span>
+                        <span>ตื่นสาย</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container contact-container">
+            <h2 class="section-title">ติดต่อฉัน</h2>
+            <div class="email-wrapper">
+                <a href="mailto:6722110009@prcs.ac.th" class="email-link">
+                    6722110009@prcs.ac.th
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 อมรรัตน์ แสงก่ำ. สงวนลิขสิทธิ์.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
